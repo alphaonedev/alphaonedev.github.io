@@ -1,0 +1,21 @@
+# AlphaOne Dev — Open-Source AI Infrastructure
+
+> Root `llms.txt` index for `alphaonedev.github.io`. Primary project documentation lives under `/ai-memory-mcp/` (open-source Apache License 2.0 persistent endpoint memory substrate for AI agents, clusters, swarms, and hives) and at `https://agenticmem.co/`.
+
+## ai-memory (Open Source · Apache License 2.0)
+
+- [ai-memory llms.txt](https://alphaonedev.github.io/ai-memory-mcp/llms.txt): Canonical machine-readable index for `ai-memory` (Track 1 SQLite MCP and Track 2 Enterprise Federation on PostgreSQL 19).
+- [ai-memory llms-full.txt](https://alphaonedev.github.io/ai-memory-mcp/llms-full.txt): Single-fetch complete setup and AI agent operational playbook.
+- [ai-memory Documentation Home](https://alphaonedev.github.io/ai-memory-mcp/): Overview, install commands, architecture, and releases.
+- [GitHub Repository (alphaonedev/ai-memory-mcp)](https://github.com/alphaonedev/ai-memory-mcp): Source code, releases, security advisories, and Apache-2.0 license.
+
+## Use Cases
+
+- [Top Federal Use Cases](https://alphaonedev.github.io/ai-memory-mcp/top-federal-use-cases.html): Public-sector and defense-adjacent use cases, including legal non-lethal robotics, drones, and autonomous vehicles.
+- [Top Commercial Use Cases](https://alphaonedev.github.io/ai-memory-mcp/top-commercial-use-cases.html): Enterprise and commercial use cases, including robotics, drones, and autonomous vehicles.
+- [Top Gaming Use Cases](https://alphaonedev.github.io/ai-memory-mcp/top-gaming-use-cases.html): Persistent NPC, live-ops, QA, and multi-agent gaming workflows.
+
+## AgenticMem (Commercial Site & Docs)
+
+- [AgenticMem llms.txt](https://agenticmem.co/llms.txt): Root-domain `llms.txt` for AgenticMem.
+- [AgenticMem Home](https://agenticmem.co/): Commercial offerings and product thesis for enterprise, federated, cryptographically attested endpoint memory.
